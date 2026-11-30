@@ -195,8 +195,8 @@ app.get("/yoyo/create",(req, res) => {
 
 app.get("/yoyo/:number",(req,res) => {
   const number = req.params.number;
-  const dettail = yoyos[number];
-  res.render('yoyo_detail', { data: dettail });
+  const detail = yoyos[number];
+  res.render('yoyo_detail', { id: number, data: detail });
 });
 
 app.get("/yoyo/delete/:number", (req, res) => {
@@ -241,8 +241,9 @@ app.post("/yoyo/update/:number", (req, res) => {
 });
 
 app.post("/yoyo/maintenance/:number", (req,res) => {
-  yoyos[req.params.number].data = getToday();
-  console.log ( yoyos );
+  const number = req.params.number;
+  yoyos[number].data = getToday();
+  console.log(yoyos[number]);
   res.redirect( '/yoyo' );
 });
 
