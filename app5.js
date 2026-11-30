@@ -240,5 +240,11 @@ app.post("/yoyo/update/:number", (req, res) => {
   res.redirect( '/yoyo' );
 });
 
+app.post("/yoyo/maintenance/:number", (req,res) => {
+  yoyos[req.params.number].data = getToday();
+  console.log ( yoyos );
+  res.redirect( '/yoyo' );
+});
+
 
 app.listen(8080, () => console.log("Example app listening on port 8080!"));
