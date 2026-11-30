@@ -40,6 +40,15 @@ let yoyos = [
   { id:13, style:"5A", name:"code3", color:"ネイビー(sketch)", Bearing:"C3カーブベアリング", string:"Jストリング(イエロー)", long:"93cm", pads:"SGHG硬度40", Equipment:"ponウエイト", data:""},
 ]
 
+// 現在の日付を「YYYY-MM-DD」形式で取得する関数
+  function getTodayString() {
+    const now = new Date();
+    const year = now.getFullYear();
+    const month = String(now.getMonth() + 1).padStart(2, "0"); // 0埋め
+    const day = String(now.getDate()).padStart(2, "0");        // 0埋め
+    return `${year}-${month}-${day}`;
+  }
+
 app.get("/keiyo", (req, res) => {
   // 本来ならここにDBとのやり取りが入る
   res.render('db2', { data: station });
