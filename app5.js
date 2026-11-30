@@ -46,7 +46,7 @@ let yoyos = [
     const year = now.getFullYear();
     const month = String(now.getMonth() + 1).padStart(2, "0"); // 0埋め
     const day = String(now.getDate()).padStart(2, "0");        // 0埋め
-    return `${year}-${month}-${day}`;
+    return `${year}/${month}/${day}`;
   }
 
 app.get("/keiyo", (req, res) => {
