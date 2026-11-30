@@ -9,6 +9,7 @@ graph
     /yoyo/create[新規登録]
     post_/yoyo[新規登録処理]
     
+    
     /yoyo --> /yoyo/:number --> /yoyo
     /yoyo/:number --> /yoyo/edit/:number -->/yoyo
     /yoyo/:number --> /yoyo/maintenance/:number --> /yoyo
