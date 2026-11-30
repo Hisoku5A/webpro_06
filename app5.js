@@ -41,7 +41,7 @@ let yoyos = [
 ]
 
 // 現在の日付を「YYYY-MM-DD」形式で取得する関数
-  function getTodayString() {
+  function getToday() {
     const now = new Date();
     const year = now.getFullYear();
     const month = String(now.getMonth() + 1).padStart(2, "0"); // 0埋め
