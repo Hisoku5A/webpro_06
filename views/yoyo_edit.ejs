@@ -6,12 +6,13 @@
 </head>
 <body>
   <h2><%= data.name %>の編集</h2>
-  <form action="/yoyo/update/<%= data.id %>" method="POST">
+  <form action="/yoyo/update/<%= data.id -1 %>" method="POST">
     <table>
       <tr><th>項目</th><th>データ</th></tr>
       <tr><td>スタイル</td><td><input type="text" name="style" value="<%= data.style %>"></td></tr>
       <tr><td>ヨーヨーの名前</td><td><input type="text" name="name" value="<%= data.name %>"></td></tr>
       <tr><td>色</td><td><input type="text" name="color" value="<%= data.color %>"></td></tr>
+      <tr><td>ベアリング</td><td><input type="text" name="Bearing" value="<%= data.Bearing %>"></td></tr>
       <tr><td>ストリング</td><td><input type="text" name="string" value="<%= data.string %>"></td></tr>
       <tr><td>長さ</td><td><input type="text" name="long" value="<%= data.long %>"></td></tr>
       <tr><td>パッド</td><td><input type="text" name="pads" value="<%= data.pads %>"></td></tr>
