@@ -28,16 +28,16 @@ let yoyos = [
   { id:1, style:"1A", name:"アクト3", color:"シルバー", Bearing:"ミネベアカーブベアリング", string:"Jストリング(イエロー)", long:"床からみぞおちまで", pads:"SGHG硬度70", Equipment:"-", data:"" },
   { id:2, style:"1A", name:"プラグマ", color:"ブラック×レインボースプラッシュ", Bearing:"C3カーブベアリング", string:"Kストリング ノーマル(ホワイト)", long:"床からみぞおちまで", pads:"SGHG硬度70", Equipment:"-", data:"" },
   { id:3, style:"1A", name:"レインフライEX", color:"マットブラック×パープルリム", Bearing:"初期搭載カーブベアリング", string:"Jストリング(イエロー)", long:"床からみぞおちまで", pads:"SGHG硬度60", Equipment:"-", data:"" },
-  { id:4, style:"2A", name:"ループ720", color:"オレンジ/グリーン", Bearing:"赤×青スペーサー", string:"22P2N(ホワイト)", long:"81cm", pads:"", Equipment:"-", data:"" },
-  { id:5, style:"2A", name:"ループ720", color:"オレンジ/グリーン", Bearing:"赤×青スペーサー", string:"22P2N(ホワイト)", long:"81cm", pads:"", Equipment:"-", data:"" },
-  { id:6, style:"3A", name:"エンタングル2", color:"raw", Bearing:"ノンブランド曲面加工ベアリング", string:"3Aストリング(ホワイト)", long:"84cm", pads:"SGHG硬度40", Equipment:"-", data:"" },
-  { id:7, style:"3A", name:"エンタングル2", color:"raw", Bearing:"ノンブランド曲面加工ベアリング", string:"3Aストリング(ホワイト)", long:"84cm", pads:"SGHG硬度40", Equipment:"-", data:"" },
-  { id:8, style:"4A", name:"コントレイル", color:"イエロー/ゴールドハブ", Bearing:"C3フラットベアリング", string:"22P2N(ホワイト)", long:"105cm", pads:"REWIND JAPANパッド ノーマル", Equipment:"-", data:"" },
-  { id:9, style:"4A", name:"コントレイル", color:"ミントグリーン/シルバーハブ", Bearing:"C3フラットベアリング", string:"22P2N(ホワイト)", long:"105cm", pads:"REWIND JAPANパッド ノーマル", Equipment:"-", data:"" },
+  { id:4, style:"2A", name:"ループ720", color:"オレンジ/グリーン", Bearing:"初期搭載", string:"22P2N(ホワイト)", long:"81cm", pads:"", Equipment:"赤×青スペーサー", data:"" },
+  { id:5, style:"2A", name:"ループ720", color:"オレンジ/グリーン", Bearing:"初期搭載", string:"22P2N(ホワイト)", long:"81cm", pads:"", Equipment:"赤×青スペーサー", data:"" },
+  { id:6, style:"3A", name:"エンタングル2", color:"raw", Bearing:"ノンブランド曲面加工ベアリング", string:"3Aストリング(ホワイト)", long:"84cm", pads:"SGHG硬度40", Equipment:"3D Printed Rings 0.8g (Struggle / Entangle2)", data:"" },
+  { id:7, style:"3A", name:"エンタングル2", color:"raw", Bearing:"ノンブランド曲面加工ベアリング", string:"3Aストリング(ホワイト)", long:"84cm", pads:"SGHG硬度40", Equipment:"3D Printed Rings 0.8g (Struggle / Entangle2)", data:"" },
+  { id:8, style:"4A", name:"コントレイル", color:"イエロー/ゴールドハブ", Bearing:"C3フラットベアリング", string:"22P2N(ホワイト)", long:"105cm", pads:"REWIND JAPANパッド ノーマル", Equipment:"Thin×Middle", data:"" },
+  { id:9, style:"4A", name:"コントレイル", color:"ミントグリーン/シルバーハブ", Bearing:"C3フラットベアリング", string:"22P2N(ホワイト)", long:"105cm", pads:"REWIND JAPANパッド ノーマル", Equipment:"Thin×Middle", data:"" },
   { id:10, style:"5A", name:"アクト3", color:"ブルー", Bearing:"C3カーブベアリング", string:"22P2N(ホワイト)", long:"93cm", pads:"SGHG硬度40", Equipment:"ponウエイト", data:"" },
   { id:11, style:"5A", name:"アクト3", color:"ブルー", Bearing:"C3カーブベアリング", string:"22P2N(ホワイト)", long:"93cm", pads:"SGHG硬度40", Equipment:"ponウエイト", data:"" },
   { id:12, style:"5A", name:"スピーダホリックXX", color:"グロウ", Bearing:"C3カーブベアリング", string:"22P2N(ホワイト)", long:"93cm", pads:"SGHG硬度40", Equipment:"ponウエイト", data:"" },
-  { id:13, style:"5A", name:"code3", color:"ネイビー(sketch)", Bearing:"C3カーブベアリング", string:"Jストリング(イエロー)", long:"93cm", pads:"SGHG硬度40", Equipment:"ponウエイト", data:""},
+  { id:13, style:"5A", name:"code3", color:"ネイビー(sketch)", Bearing:"C3カーブベアリング", string:"Jストリング(イエロー)", long:"93cm", pads:"SGHG硬度40", Equipment:"MomijiPC", data:""},
 ]
 
 // 現在の日付を「YYYY-MM-DD」形式で取得する関数
