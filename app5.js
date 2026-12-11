@@ -190,7 +190,7 @@ app.get("/yoyo", (req, res) => {
 });
 
 app.get("/yoyo/create",(req, res) => {
-  res.redirect('/pubric/yoyo_add.html');
+  res.redirect('yoyo_add');
 });
 
 app.get("/yoyo/:number",(req,res) => {
