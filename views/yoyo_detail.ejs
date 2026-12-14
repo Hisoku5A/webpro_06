@@ -8,7 +8,6 @@
   <h2><%= data.name %>の詳細</h2>
   <table>
     <tr><th>項目</th><th>データ</th></tr>
-    <tr><td>ID</td><td><%= data.id %></td></tr>
     <tr><td>スタイル</td><td><%=data.style %></td></tr>
     <tr><td>名前</td><td><%= data.name %></td></tr>
     <tr><td>色</td><td><%= data.color %></td></tr>
@@ -23,6 +22,7 @@
     <button type="submit">メンテナンスした</button>
   </form>
   <a href="/yoyo/edit/<%= data.id -1 %>">編集する</a>
+  <a href="/yoyo/delete/<%= data.id -1 %>" onclick="return confirm('本当に削除しますか？')">削除する</a>
   <a href="/yoyo">ヨーヨーの一覧に戻る</a>
 </body>
 </html>
