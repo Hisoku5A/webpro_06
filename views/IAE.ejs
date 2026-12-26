@@ -1,0 +1,21 @@
+<!Doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>収支記録</title>
+</head>
+<body>
+  <h2>収支記録</h2>
+  <table>
+    <tr><th>収支</th><th>日付</th></tr>
+      <% let number = 0 %>
+      <% for( let row of data ) { %>
+        <td><a href="/IAE/<%= number %>"><%= row.move %></a></td>
+        <td><%= row.date %></td>
+        </tr>
+        <% number += 1 %>
+      <% } %>
+  </table>
+  <a href="/IAE/add">追加する</a>
+</body>
+</html>
