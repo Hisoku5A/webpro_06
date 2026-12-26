@@ -43,13 +43,13 @@ let yoyos = [
 let IncomeAndExpenses = [
   { id:1, move:"-1700", date:"2026/11/18", deteil:"ヨーヨーストリング", url:"https://yoyostorerewind.com/products/j-string-1a-style-50pcs" },
   { id:2, move:"+10000", date:"2026/12/02", deteil:"給料(12/10分)", url:"-" },
-  { id:3, move:"-2000", date:"2026/11/01", deteil:"カラオケ", url:"-"},
+  { id:3, move:"-2000", date:"2026/12/02", deteil:"カラオケ", url:"-"},
 ]
 
 let Progress = [
-  { id:1, name:"A", progress:"15", date:"2026/11/18" },
-  { id:2, name:"B", progress:"20", date:"2026/12/02" },
-  { id:3, name:"C", progress:"9", date:"2026/11/01" },
+  { id:1, name:"A(実際にはページ名を入れる)", progress:"15", date:"2026/11/18" },
+  { id:2, name:"B(実際にはページ名を入れる)", progress:"20", date:"2026/12/02" },
+  { id:3, name:"C(実際にはページ名を入れる)", progress:"9", date:"2026/11/01" },
 ] 
 
 let A =[
@@ -329,7 +329,7 @@ app.post("/yoyo/maintenance/:number", (req,res) => {
 });
 
 app.get("/IAE", (req, res) => {
-  res.render('income', { data: IncomeAndExpenses });
+  res.render('IAE', { data: IncomeAndExpenses });
 });
 
 app.get("/progress", (req, res) => {
