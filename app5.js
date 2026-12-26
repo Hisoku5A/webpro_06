@@ -47,25 +47,25 @@ let IncomeAndExpenses = [
 ]
 
 let Progress = [
-  { id:1, name:"A(実際にはページ名を入れる)", progress:"15", date:"2026/11/18" },
-  { id:2, name:"B(実際にはページ名を入れる)", progress:"20", date:"2026/12/02" },
-  { id:3, name:"C(実際にはページ名を入れる)", progress:"9", date:"2026/11/01" },
+  { id:1, name:"A", progress:"15", date:"2026/11/18", Overview:"Aの概要(自己都合により省略)" },
+  { id:2, name:"B", progress:"20", date:"2026/12/02", Overview:"Bの概要(自己都合により省略)" },
+  { id:3, name:"C", progress:"9", date:"2026/11/01", Overview:"Cの概要(自己都合により省略)" },
 ] 
 
-let A =[
+let ID1 =[
   { id:1, name:"根幹ページ", progress:"Finish", date:"2026/11/18" },
-  { id:2, name:"CRUD機能", progress:"Finish", date:"2026/12/02" },
-  { id:3, name:"データベース接続", progress:"Finish", date:"2026/11/01" },
-  { id:4, name:"遷移先ページ1", progress:"Get started", date:"2026/12/23" },
-  { id:5, name:"遷移先ページ2", progress:"Not yet started", date:"" },
-  { id:6, name:"遷移先ページ3", progress:"Not yet started", date:"" },
-  { id:7, name:"遷移先ページ4", progress:"Not yet started", date:"" },
-  { id:8, name:"遷移先ページ5", progress:"Not yet started", date:"" },
-  { id:9, name:"遷移先ページ6", progress:"Not yet started", date:"" },
-  { id:10, name:"遷移先ページ7", progress:"Not yet started", date:"" },
-  { id:11, name:"遷移先ページ8", progress:"Not yet started", date:"" },
-  { id:12, name:"遷移先ページ9", progress:"Not yet started", date:"" },
-  { id:13, name:"遷移先ページ10", progress:"Not yet started", date:"" },
+  { id:2, name:"遷移先ページ1", progress:"Get started", date:"2026/12/23" },
+  { id:3, name:"遷移先ページ2", progress:"Not yet started", date:"" },
+  { id:4, name:"遷移先ページ3", progress:"Not yet started", date:"" },
+  { id:5, name:"遷移先ページ4", progress:"Not yet started", date:"" },
+  { id:6, name:"遷移先ページ5", progress:"Not yet started", date:"" },
+  { id:7, name:"遷移先ページ6", progress:"Not yet started", date:"" },
+  { id:8, name:"遷移先ページ7", progress:"Not yet started", date:"" },
+  { id:9, name:"遷移先ページ8", progress:"Not yet started", date:"" },
+  { id:10, name:"遷移先ページ9", progress:"Not yet started", date:"" },
+  { id:11, name:"遷移先ページ10", progress:"Not yet started", date:"" },
+  { id:12, name:"遷移先ページ11", progress:"Not yet started", date:"" },
+  { id:13, name:"遷移先ページ12", progress:"Not yet started", date:"" },
   { id:14, name:"埋め込み動画1", progress:"Finish", date:"2026/12/02" },
   { id:15, name:"埋め込み動画2", progress:"Not yet started", date:"" },
   { id:16, name:"埋め込み動画3", progress:"Not yet started", date:"" },
@@ -75,7 +75,7 @@ let A =[
   { id:20, name:"埋め込み動画7", progress:"Not yet started", date:"" },
 ]
 
-let B =[
+let ID2 =[
   { id:1, name:"A", progress:"Finish", date:"2026/11/18" },
   { id:2, name:"B", progress:"Finish", date:"2026/12/02" },
   { id:3, name:"C", progress:"Finish", date:"2026/11/01" },
@@ -98,7 +98,7 @@ let B =[
   { id:20, name:"T", progress:"Not yet started", date:"" },
 ]
 
-let C =[
+let ID3 =[
   { id:1, name:"A", progress:"Finish", date:"2026/11/18" },
   { id:2, name:"B", progress:"Finish", date:"2026/12/02" },
   { id:3, name:"C", progress:"Finish", date:"2026/11/01" },
@@ -332,20 +332,38 @@ app.get("/IAE", (req, res) => {
   res.render('IAE', { data: IncomeAndExpenses });
 });
 
+app.get("/IAE/add", (req, res) => {
+  res.redirect('/public/IAE_add.html');
+});
+
+app.get("/IAE/:number",(req,res)=>{
+  const number = req.params.number;
+  const dettail = IncomeAndExpenses[number];
+  res.render('IAE_detail', { data: dettail });
+});
+
+app.get("/IAE/delete/:number", (req, res) => {
+  IncomeAndExpenses.splice( req.params.number, 1 );
+  res.redirect('/IAE' );
+});
+
+app.post("/IAE", (req, res) => {
+  const id = IncomeAndExpenses.length + 1;
+  const move = req.body.move;
+  const date = getToday();
+  const deteil = req.body.deteil;
+  const url = req.body.url;
+  IncomeAndExpenses.push( { id: id, move: move, date: date, deteil: deteil, url: url } );
+  console.log( IncomeAndExpenses );
+  res.render('IAE', {data: IncomeAndExpenses} );
+});
+
 app.get("/progress", (req, res) => {
   res.render('progress', { data: Progress });
 });
 
 app.get("/A", (req, res) => {
-  res.render('A', { data: A });
-});
-
-app.get("/B", (req, res) => {
-  res.render('B', { data: B });
-});
-
-app.get("/C", (req, res) => {
-  res.render('C', { data: C });
+  res.render('A', { data: ID1 });
 });
 
 app.listen(8080, () => console.log("Example app listening on port 8080!"));
