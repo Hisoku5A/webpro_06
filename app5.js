@@ -40,6 +40,87 @@ let yoyos = [
   { id:13, style:"5A", name:"code3", color:"ネイビー(sketch)", Bearing:"C3カーブベアリング", string:"Jストリング(イエロー)", long:"93cm", pads:"SGHG硬度40", Equipment:"MomijiPC", data:""},
 ]
 
+let IncomeAndExpenses = [
+  { id:1, move:"-1700", date:"2026/11/18", deteil:"ヨーヨーストリング", url:"https://yoyostorerewind.com/products/j-string-1a-style-50pcs" },
+  { id:2, move:"+10000", date:"2026/12/02", deteil:"給料(12/10分)", url:"-" },
+  { id:3, move:"-2000", date:"2026/11/01", deteil:"カラオケ", url:"-"},
+]
+
+let Progress = [
+  { id:1, name:"A", progress:"15", date:"2026/11/18" },
+  { id:2, name:"B", progress:"20", date:"2026/12/02" },
+  { id:3, name:"C", progress:"9", date:"2026/11/01" },
+] 
+
+let A =[
+  { id:1, name:"根幹ページ", progress:"Finish", date:"2026/11/18" },
+  { id:2, name:"CRUD機能", progress:"Finish", date:"2026/12/02" },
+  { id:3, name:"データベース接続", progress:"Finish", date:"2026/11/01" },
+  { id:4, name:"遷移先ページ1", progress:"Get started", date:"2026/12/23" },
+  { id:5, name:"遷移先ページ2", progress:"Not yet started", date:"" },
+  { id:6, name:"遷移先ページ3", progress:"Not yet started", date:"" },
+  { id:7, name:"遷移先ページ4", progress:"Not yet started", date:"" },
+  { id:8, name:"遷移先ページ5", progress:"Not yet started", date:"" },
+  { id:9, name:"遷移先ページ6", progress:"Not yet started", date:"" },
+  { id:10, name:"遷移先ページ7", progress:"Not yet started", date:"" },
+  { id:11, name:"遷移先ページ8", progress:"Not yet started", date:"" },
+  { id:12, name:"遷移先ページ9", progress:"Not yet started", date:"" },
+  { id:13, name:"遷移先ページ10", progress:"Not yet started", date:"" },
+  { id:14, name:"埋め込み動画1", progress:"Finish", date:"2026/12/02" },
+  { id:15, name:"埋め込み動画2", progress:"Not yet started", date:"" },
+  { id:16, name:"埋め込み動画3", progress:"Not yet started", date:"" },
+  { id:17, name:"埋め込み動画4", progress:"Not yet started", date:"" },
+  { id:18, name:"埋め込み動画5", progress:"Not yet started", date:"" },
+  { id:19, name:"埋め込み動画6", progress:"Not yet started", date:"" },
+  { id:20, name:"埋め込み動画7", progress:"Not yet started", date:"" },
+]
+
+let B =[
+  { id:1, name:"A", progress:"Finish", date:"2026/11/18" },
+  { id:2, name:"B", progress:"Finish", date:"2026/12/02" },
+  { id:3, name:"C", progress:"Finish", date:"2026/11/01" },
+  { id:4, name:"D", progress:"Get started", date:"2026/12/23" },
+  { id:5, name:"E", progress:"Not yet started", date:"" },
+  { id:6, name:"F", progress:"Not yet started", date:"" },
+  { id:7, name:"G", progress:"Not yet started", date:"" },
+  { id:8, name:"H", progress:"Not yet started", date:"" },
+  { id:9, name:"I", progress:"Not yet started", date:"" },
+  { id:10, name:"J", progress:"Not yet started", date:"" },
+  { id:11, name:"K", progress:"Not yet started", date:"" },
+  { id:12, name:"L", progress:"Not yet started", date:"" },
+  { id:13, name:"M", progress:"Not yet started", date:"" },
+  { id:14, name:"N", progress:"Finish", date:"2026/12/02" },
+  { id:15, name:"O", progress:"Not yet started", date:"" },
+  { id:16, name:"P", progress:"Not yet started", date:"" },
+  { id:17, name:"Q", progress:"Not yet started", date:"" },
+  { id:18, name:"R", progress:"Not yet started", date:"" },
+  { id:19, name:"S", progress:"Not yet started", date:"" },
+  { id:20, name:"T", progress:"Not yet started", date:"" },
+]
+
+let C =[
+  { id:1, name:"A", progress:"Finish", date:"2026/11/18" },
+  { id:2, name:"B", progress:"Finish", date:"2026/12/02" },
+  { id:3, name:"C", progress:"Finish", date:"2026/11/01" },
+  { id:4, name:"D", progress:"Get started", date:"2026/12/23" },
+  { id:5, name:"E", progress:"Not yet started", date:"" },
+  { id:6, name:"F", progress:"Not yet started", date:"" },
+  { id:7, name:"G", progress:"Not yet started", date:"" },
+  { id:8, name:"H", progress:"Not yet started", date:"" },
+  { id:9, name:"I", progress:"Not yet started", date:"" },
+  { id:10, name:"J", progress:"Not yet started", date:"" },
+  { id:11, name:"K", progress:"Not yet started", date:"" },
+  { id:12, name:"L", progress:"Not yet started", date:"" },
+  { id:13, name:"M", progress:"Not yet started", date:"" },
+  { id:14, name:"N", progress:"Finish", date:"2026/12/02" },
+  { id:15, name:"O", progress:"Not yet started", date:"" },
+  { id:16, name:"P", progress:"Not yet started", date:"" },
+  { id:17, name:"Q", progress:"Not yet started", date:"" },
+  { id:18, name:"R", progress:"Not yet started", date:"" },
+  { id:19, name:"S", progress:"Not yet started", date:"" },
+  { id:20, name:"T", progress:"Not yet started", date:"" },
+]
+
 // 現在の日付を「YYYY-MM-DD」形式で取得する関数
   function getToday() {
     const now = new Date();
