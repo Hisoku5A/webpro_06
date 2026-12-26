@@ -328,5 +328,24 @@ app.post("/yoyo/maintenance/:number", (req,res) => {
   res.redirect( '/yoyo' );
 });
 
+app.get("/IAE", (req, res) => {
+  res.render('income', { data: IncomeAndExpenses });
+});
+
+app.get("/progress", (req, res) => {
+  res.render('progress', { data: Progress });
+});
+
+app.get("/A", (req, res) => {
+  res.render('A', { data: A });
+});
+
+app.get("/B", (req, res) => {
+  res.render('B', { data: B });
+});
+
+app.get("/C", (req, res) => {
+  res.render('C', { data: C });
+});
 
 app.listen(8080, () => console.log("Example app listening on port 8080!"));
